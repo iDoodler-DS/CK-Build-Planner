@@ -58,4 +58,4 @@ CK Build Planner is free to use, with no ads and no payments. It is an unofficia
 
 The planner uses [Preact](https://preactjs.com) (MIT License) and the [Jersey 10](https://fonts.google.com/specimen/Jersey+10) font (SIL Open Font License). Their license texts are in the `docs` folder.
 
-Game data last updated: 2026-12-30
+Last updated: 2026-12-30
